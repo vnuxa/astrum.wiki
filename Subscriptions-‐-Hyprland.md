@@ -18,13 +18,13 @@ signal_data: HyprlandWorkspaces
 
 ## Methods
 
-### `hyprland:set_workspace(workspace)`
+### `services.hyprland:set_workspace(workspace)`
 Sets the active workspace to the one specified within hyprland
 ```lua
 ---@param workspace number
 ```
 
-### `hyprland:get_active_workspace()`
+### `services.hyprland:get_active_workspace()`
 Gets the current active workspace id
 ```lua
 ---@return integer
