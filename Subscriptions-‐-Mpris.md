@@ -124,7 +124,7 @@ Sets the shuffle of the player
 
 ### `player:get_volume()`
 Gets the volume of the player
-```
+```lua
 ---@return number
 ```
 
